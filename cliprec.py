@@ -1,6 +1,6 @@
 import pyperclip, time
 
-
+print('Recording clipboard!!!!! \n Ctrl+C on Terminal to end ')
 previous_content = ''
 try:
     while True:
