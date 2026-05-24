@@ -11,6 +11,6 @@ try:
             print(content)
             previous_content = content
 
-        time.sleep(0.01)  # avoid hogging the CPU.
+        time.sleep(0.1)  # avoid hogging the CPU.
 except KeyboardInterrupt:
     pass
